@@ -1,0 +1,8 @@
+[
+  "help",
+  "list",
+  "stop",
+  "create myapp",
+  "stop myapp",
+  "history"
+]
