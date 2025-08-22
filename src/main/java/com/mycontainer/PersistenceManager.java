@@ -16,7 +16,7 @@ public class PersistenceManager {
                 writer.println("  {");
                 writer.println("    \"name\": \"" + c.getName() + "\",");
                 writer.println("    \"status\": \"" + c.getStatus() + "\",");
-                writer.println("    \"createdTime\": \"" + c.getCreatedTime() + "\"");
+                writer.println("    \"createdTime\": \"" + c.getCreatedAt() + "\"");
                 writer.print("  }");
                 if (i < containers.size() - 1) writer.println(",");
                 else writer.println();
